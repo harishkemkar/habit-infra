@@ -19,3 +19,27 @@ resource "aws_dynamodb_table" "habit_table" {
     Project = var.project
   }
 }
+
+
+resource "aws_dynamodb_table" "habit_completions" {
+  name         = "${var.project}-completions"
+  billing_mode = "PAY_PER_REQUEST"
+
+  hash_key  = "habit_id"
+  range_key = "completion_date"
+
+  attribute {
+    name = "habit_id"
+    type = "S"
+  }
+
+  attribute {
+    name = "completion_date"
+    type = "S"
+  }
+
+  tags = {
+    Name    = "${var.project}-completions"
+    Project = var.project
+  }
+}
