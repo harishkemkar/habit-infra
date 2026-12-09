@@ -17,9 +17,10 @@ CI/CD using GitHub Actions
 This repository is responsible only for infrastructure provisioning. Application deployment resources such as ECS task definitions and ECS services are maintained separately.
 
 (![Alt Text](/image_8b64a9e0.jpg)).
-(![Alt Text]()).
-(![Alt Text]()).
 
+(![Alt Text](/image_2d7e8649.jpg)).
+
+(![Alt Text](/image_b875d9a7.jpg)).
 
 Infrastructure Modules
 Networking Module
